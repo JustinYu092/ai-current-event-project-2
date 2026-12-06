@@ -18,9 +18,9 @@ Automated screening tools now help decide who gets an interview for many jobs, s
 
 ## Key findings
 
-In May 2025, Judge Rita Lin of the U.S. District Court for the Northern District of California granted preliminary certification of an age discrimination collective in Mobley v. Workday. The collective covers job applicants aged 40 and older who were denied employment recommendations through Workday's platform since September 24, 2020. Workday says the claims lack merit.
+In May 2025, Judge Rita Lin of the U.S. District Court for the Northern District of California granted preliminary certification of an age discrimination collective in Mobley v. Workday. It covers job applicants aged 40 and older who were denied employment recommendations through Workday's platform since September 24, 2020. In March 2026 the judge ruled that job applicants can bring disparate-impact age claims under the ADEA. More than 15,000 people have joined the collective, and in November 2026 Workday asked the court to decertify it. Workday denies the allegations and says its AI tools are not trained to use protected characteristics like age.
 
-In January 2026, job seekers filed a proposed class action against Eightfold AI. The suit claims Eightfold compiled secret reports on candidates, which the plaintiffs argue makes it subject to the Fair Credit Reporting Act, and that applicants could not view or correct them. Eightfold says the allegations are without merit.
+In January 2026, two job seekers sued Eightfold AI in California state court (Kistler v. Eightfold AI). The complaint says Eightfold ranks applicants with a 0 to 5 Match Score using data from outside the application, which the plaintiffs argue makes it subject to the Fair Credit Reporting Act, so applicants should be able to see and correct their reports. The case has since moved to federal court. Eightfold says the allegations are without merit.
 
 The EU AI Act classifies AI systems used for recruitment or selection, including systems that filter job applications and evaluate candidates, as high-risk (Annex III, point 4(a)).
 
