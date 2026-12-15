@@ -9,11 +9,10 @@ computer science course about AI hiring bias and lawsuits.
 - Course / Subject & Level: Tooling for Programmers 
 - Assignment Type & Goal: 3 minute presentation on current events or a topic relating to AI(within the last 6 months)
 
-Please review the project at the link below and suggest a grade using the 
+Please review the project in the **files I have attached** and suggest a grade using the 
 rubric I have provided. Give me a score for each category, an overall 
 suggested grade, specific strengths, and areas to improve.
 
-**GitHub Repository:** [Project Repo](https://github.com/JustinYu092/ai-current-event-project-2)
 
 ### Evaluation Rules:
 1. Judge my work strictly against the rubric criteria and level descriptors provided below—do not invent extra requirements or grade on a different scale.
@@ -50,20 +49,6 @@ Grading Rubric (each category is worth 25 points, total out of 100):
      summary, YouTube link, discussion question, sources)?
    - Is the Discussion board used for team communication or peer responses?
 
-3. AI Evaluation Setup (25 points)
-   - Did the group submit to 2 different AI models?
-   - Are the full prompts saved and visible in the repository?
-   - Is the rubric included in the prompt so the AI has context?
-   - Is the AI's full response saved alongside the prompt?
-   - Is the prompt specific and thoughtful, or is it vague and generic?
-
-4. Reflection Quality (25 points)
-   - Does the reflection compare the two AI grading results?
-   - Does the group share a clear opinion about whether they agree 
-     with the AI's suggested grade?
-   - Does the group reflect on how AI helped or did not help 
-     during their research?
-   - Is the reflection honest and specific, with real examples?
 
 
 ## Evaluation Response
