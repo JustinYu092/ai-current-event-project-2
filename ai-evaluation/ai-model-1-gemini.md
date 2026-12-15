@@ -3,16 +3,34 @@
 ## Prompt
 
 You are a college instructor evaluating a student group project for a basic 
-computer science course about artificial intelligence.
+computer science course about AI hiring bias and lawsuits.
 
-Please review the project at the links below and suggest a grade using the 
+### Context
+- Course / Subject & Level: Tooling for Programmers 
+- Assignment Type & Goal: 3 minute presentation on current events or a topic relating to AI(within the last 6 months)
+
+Please review the project at the link below and suggest a grade using the 
 rubric I have provided. Give me a score for each category, an overall 
 suggested grade, specific strengths, and areas to improve.
 
-**GitHub Repository:** [paste your link here]
-**YouTube Video:** [paste your YouTube link here — make sure it is public]
+**GitHub Repository:** [Project Repo](https://github.com/JustinYu092/ai-current-event-project-2)
 
----
+### Evaluation Rules:
+1. Judge my work strictly against the rubric criteria and level descriptors provided below—do not invent extra requirements or grade on a different scale.
+2. If a rubric criterion depends on something not visible in what I pasted (e.g., visual design, live demo, formatting outside plain text, or external sources you cannot verify), explicitly mark it as [Needs manual check] rather than guessing.
+3. Do not rewrite my project for me unless I ask; first show me where the gaps are and how to fix them myself.
+4. Keep your tone honest, objective, and practical—avoid empty praise.
+
+### Output Format
+
+Please provide:
+- A score out of 25 for each of the 4 categories above
+- A total score out of 100
+- 2–3 specific strengths of this project
+- 2–3 specific areas that could be improved
+- Any other comments you think are useful
+
+### Rubric
 
 Grading Rubric (each category is worth 25 points, total out of 100):
 
@@ -47,13 +65,5 @@ Grading Rubric (each category is worth 25 points, total out of 100):
      during their research?
    - Is the reflection honest and specific, with real examples?
 
----
-
-Please provide:
-- A score out of 25 for each of the 4 categories above
-- A total score out of 100
-- 2–3 specific strengths of this project
-- 2–3 specific areas that could be improved
-- Any other comments you think are useful
 
 ## Evaluation Response
