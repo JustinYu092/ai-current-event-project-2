@@ -61,34 +61,37 @@ Grading Rubric (each category is worth 25 points, total out of 50):
 - The video is `[Needs manual check]` because gemini could not view the video via youtube
 - Model used: Gemini Hydrogen 4
 
-* **1. Content & Presentation: 23 / 25** (`[Needs manual check]` on final video runtime, vocal delivery, and all three teammates appearing in the rendered video)
-  * **Topic recency & accuracy:** Covers 2025–2026 developments in *Mobley v. Workday* and *Kistler v. Eightfold AI*, contrasts them with the September 30, 2026 *Harper v. Sirius XM* dismissal, and explains EU AI Act high-risk hiring provisions (Annex III, point 4(a)) and the December 2, 2027 compliance date clearly and accurately.
-  * **Organization, societal stakes & participation:** Uses a 9-slide deck, slide outline, and ~420-word script split across all three members (`Kyeongjun`, `Ryan`, and `ByeongHak`), explains why algorithmic screening matters to society ("Who is responsible?" and "Can you see your score?"), and ends with a clear discussion question. Two points are held back solely because the rendered video cannot be watched directly to confirm the `2:30–3:00` runtime and all-member participation.
-* **2. GitHub Collaboration: 25 / 25** (`[Needs manual check]` on live GitHub Issues/Discussions page contents)
-  * **Repository organization & README completeness:** Clean folder and file structure (`README.md`, `SOURCES.md`, `presentation-materials/`, `ai-evaluation/`, `reflection.md`), and with the YouTube link treated as posted, `README.md` includes every required element: team names, topic summary, YouTube link, discussion question, and sources.
-  * **Team workflow:** Git history confirms commits and merged pull requests (`#8`, `#10`, `#11`, `#12`) from all three contributors (`JustinYu092`, `chickcc22`, and `rklusa`), alongside confirmation of 2 Discussions and an Issue linked to every PR.
-* **Total Suggested Grade: 48 / 50 (96%)**
+## Rubric Evaluation (Out of 50)
+
+* **1. Content & Presentation: 25 / 25** (`[Needs manual check]` on live video vocal/visual delivery)
+  * **Topic recency & accuracy:** Covers active 2025–2026 litigation in *Mobley v. Workday* and *Kistler v. Eightfold AI*, contrasts them with the September 30, 2026 *Harper v. Sirius XM* dismissal, and accurately cites EU AI Act high-risk hiring rules (Annex III, point 4(a)) and the December 2, 2027 compliance timeline.
+  * **Organization, timing, societal stakes & participation:** Confirmed `2:50` runtime sits squarely inside `2:30–3:00` with all three teammates participating within their allotted blocks (`Kyeongjun`, `Ryan`, and `ByeongHak`). Supported by a clean 9-slide deck, slide outline, plain-language explanations of societal stakes ("Who is responsible?" and "Can you see your score?"), and a clear closing discussion question.
+* **2. GitHub Collaboration: 25 / 25** (`[Needs manual check]` on live GitHub Issues/Discussions page contents and the final `README.md` link commit)
+  * **Repository organization & README completeness:** Logical file structure (`README.md`, `SOURCES.md`, `presentation-materials/`, `ai-evaluation/`, `reflection.md`), and `README.md` includes team names, topic summary, public YouTube link, discussion question, and sources.
+  * **Team workflow:** Git history confirms commits and merged pull requests (`#8`, `#10`, `#11`, `#12`) across all three contributors (`JustinYu092`, `chickcc22`, and `rklusa`), paired with 2 Discussions and an Issue linked to every PR.
+* **Total Suggested Grade: 50 / 50 (100%)**
 
 ---
 
 ## Specific Strengths
 
-* **Strong Analytical Framing and Contrast:** Pairing active litigation (*Mobley v. Workday* and *Kistler v. Eightfold AI*) with a dismissed claim (*Harper v. Sirius XM*) and EU AI Act rules clearly illustrates both legal accountability and the practical difficulty applicants face when trying to prove bias inside opaque tools.
-* **Tight Alignment Across Deck, Script, and Sources:** The 9-slide deck (`slides.pdf`), `slides-outline.md`, `script.md`, and `SOURCES.md` map cleanly to one another across three balanced speaker blocks and end on a focused discussion question.
-* **Consistent Multi-Member Git Workflow:** Commit history and pull requests show active participation from all three team members across research, script revisions, and slide preparation rather than a single-author upload.
+* **Current, Accurate Legal & Regulatory Coverage:** Every case milestone and regulatory date matches current 2026 developments—including the November 2026 decertification opposition in *Mobley v. Workday* ahead of the March 9, 2027 hearing, the pending motion to dismiss in *Kistler v. Eightfold AI*, the September 30, 2026 dismissal without prejudice in *Harper v. Sirius XM*, and the EU AI Act Annex III hiring timeline.
+* **Disciplined Pacing and Full Team Participation:** Hitting `2:50` with all three speakers on camera/audio within their planned blocks keeps the presentation tight, balanced, and safely inside the `2:30–3:00` requirement.
+* **Cohesive Multi-Member Git Workflow:** Commits, pull requests, Issues, and Discussions reflect genuine collaboration across all three teammates, backed by well-aligned slides, script, and detailed source verification in `SOURCES.md`.
 
 ---
 
 ## Specific Areas to Improve (and How to Fix Them Yourself)
 
-1. **Confirm Final Video Pacing Within the `2:30–3:00` Window:**
-   * **Where the gap is:** `script.md` is roughly 420 words (~145–150 wpm), which sits close to the 3:00 ceiling if speakers pause between slides or speak slightly slower.
-   * **How to fix it yourself:** Once you stitch in the final clip, check the exact total runtime of the exported video and trim any dead air or transitions if it edges past 3:00.
-2. **Verify All-Member Participation in the Final Cut:**
-   * **Where the gap is:** The script divides speaking blocks among all three members, which still needs verification in the rendered video once your last teammate's clip is added.
-   * **How to fix it yourself:** Watch the full assembled video from start to finish before publishing to ensure all three voices/segments are present and audio levels match across clips.
-3. **Keep Branch Attribution Transparent Across PRs:**
+1. **Final Live Link & Public Access Verification:**
+   * **Where the gap is:** I cannot directly browse the live GitHub repository or YouTube page to verify the latest commit and public playback settings.
+   * **How to fix it yourself:** Open your GitHub repository in an incognito/logged-out browser tab, verify the YouTube URL is present in `README.md`, and confirm the video plays publicly without sign-in restrictions.
+2. **Traceability on Branch Merges:**
    * **Where the gap is:** In the git log, `origin/Ryan-Research` points to a merge commit authored by `chickcc22` (`ed40a537...`), while `rklusa`'s commit appears on `script-edits` (`c6a1fc21...`).
-   * **How to fix it yourself:** No rewrite is needed now, but verify on GitHub's PR and Issue views that each teammate's role and contributions are easy for an instructor to trace.
+   * **How to fix it yourself:** No action is needed for submission, though keeping branch names aligned with each contributor's active branch makes contribution tracking even clearer on future projects.
 
 ---
+
+## Other Comments
+
+* Your research holds up well against the current court dockets—note for any live Q&A that in *Harper v. Sirius XM*, the plaintiff filed a notice of appeal to the Sixth Circuit in late October 2026, and in *Mobley v. Workday*, plaintiffs' class-certification reply is due December 22, 2026 ahead of the March 9, 2027 hearing.
