@@ -38,7 +38,7 @@ If an AI tool rejects you before a human ever reads your application, who should
 
 ## Repository structure
 
-research-notes/ holds research and notes. presentation-materials/ holds the script (script.md) and slides outline (slides-outline.md). ai-evaluation/ holds prompts and AI responses from two AI models. SOURCES.md lists all references. reflection.md holds the group reflection (Parts A and B).
+presentation-materials/ holds the script (script.md), slides outline (slides-outline.md) and slides (slides.pdf). ai-evaluation/ holds prompts and AI responses from two AI models. SOURCES.md lists all references. reflection.md holds the group reflection (Parts A and B).
 
 ## Sources
 
