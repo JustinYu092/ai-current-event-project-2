@@ -28,9 +28,9 @@ The EU AI Act classifies AI systems used for recruitment or selection, including
 
 ## Presentation video
 
-YouTube link (must be public): TBD, to be added after upload.
+YouTube link (must be public): [AI Hiring Bias and Lawsuits](https://www.youtube.com/watch?v=I09UTaaARcE)
 
-Length: target 2:30 to 3:00.
+Length: 2:50
 
 ## Discussion question
 
