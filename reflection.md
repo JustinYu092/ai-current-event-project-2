@@ -92,36 +92,35 @@ Claude Opus 5.5
 
 ### B1. How You Used AI During Research
 > Which AI tools did you use during the research phase?
+- Our group used the AI tool Claude Opus 5.5. We also used Bouncer, a small tool built by a member of our team. It checks a fetched web page and tells us whether it is the real article or a block page, CAPTCHA, login wall or paywall. Our sources table records the Bouncer result for every source.
 > What specific tasks did you use AI for?
-- Our group used AI tool, Claude Opus 5.5. We used it for three tasks. First, we tracked the latest developments in each case. Mobley v. Workday and Kistler v. Eightfold were still moving during our project, so we needed to know what had happened most recently. Second, we summarized long sources such as law-firm blog posts and court updates into short claims for our sources table. Third, we polished the wording of our research notes and presentation text.
-
-- We also used Bouncer, a small tool built by a member of our team. It checks a fetched web page and tells us whether it is the real article or a block page, CAPTCHA, login wall or paywall. Our sources table records the Bouncer result for every source.
+- We used Claude for three tasks. First, we tracked the latest developments in each case. Mobley v. Workday and Kistler v. Eightfold were still moving during our project, so we needed to know what had happened most recently. Second, we summarized long sources such as law-firm blog posts and court updates into short claims for our sources table. Third, we polished the wording of our research notes and presentation text.
 
 ### B2. What Worked Well
 > What was the most useful thing an AI did for your group?
+- The most useful thing was tracking the latest status of the cases. Our topic changes month to month, and a general search often returned older articles. Without Claude, our presentation would have described the cases as they were months earlier. Summarizing also saved time, because we could turn a long article into a one-sentence claim and then check that sentence against the source.
 > Can you give a specific example?
-- The most useful thing was that Claude made it easy to find the most recent sources. For example, it helped us find that the plaintiffs in Mobley v. Workday filed for class certification on September 14, 2026 (ECF 418) with four subclasses, that Workday opposed it on November 10, 2026, and that the hearing is set for March 9, 2027. For Eightfold, it found that the court had vacated the August 4, 2026 hearing on the motion to dismiss. Without this, our presentation would have described the cases as they were months earlier. Summarizing also saved time, because we could turn a long article into a one-sentence claim and then check that sentence against the source.
+- Claude helped us find that the plaintiffs in Mobley v. Workday filed for class certification on September 14, 2026 (ECF 418) with four subclasses, that Workday opposed it on November 10, 2026, and that the hearing is set for March 9, 2027. For Eightfold, it found that the court had vacated the August 4, 2026 hearing on the motion to dismiss.
 
 
 ### B3. What Did Not Work Well
 > Were there any times the AI gave you incorrect, outdated, or unhelpful information?
+- Yes. Claude sometimes gave us incorrect details, sometimes suggested sources that were too old for our topic, and could not read some sites at all. Some of the sources it found also disagreed with each other or described things that were not in the original documents.
 > What did you have to double-check, correct, or do yourself instead?
+- We compared every claim to the source ourselves. Bouncer could not do this for us, because it only tells us that a page is real, not whether the page supports our claim. When sources disagreed, we had to decide which one to trust. When a site blocked automated access, a team member had to open the page in a browser and paste the text in by hand.
 > Give at least one specific example.
-- The AI made mistakes that we had to catch ourselves:
-
-- It first said Workday's class certification motion asked for "3 nationwide classes." When we read the source, it was 1 class with 4 subclasses.
+- Claude first said Workday's class certification motion asked for "3 nationwide classes." When we read the source, it was 1 class with 4 subclasses.
 - It first suggested an older case, EEOC v. iTutorGroup (2023), even though our topic had to be recent.
 - A law-firm summary described the screening labels "team player" and "introvert," but those words were not in the complaint itself, so we could not present them as facts from the case.
-- Sources disagreed on the date of Eightfold's motion to dismiss (April 20 vs. April 30), and we had to decide which one to trust.
-- Some sites (Forbes, Akin, CourtListener) blocked automated access with a 403 error, so a team member had to open the page in a browser and paste the text in by hand.
+- Sources disagreed on the date of Eightfold's motion to dismiss (April 20 vs. April 30).
+- Some sites (Forbes, Akin, CourtListener) blocked automated access with a 403 error.
 
-- Bouncer also had a limit. It only tells us that a page is real. It does not tell us whether the page supports our claim, so we still compared every claim to the source ourselves.
 
 
 ### B4. Overall Reflection
 > How did using AI change the way your group worked on this project?
+- AI made our research faster, especially for following cases that changed during the project. It also changed our work: we spent less time searching and more time checking. Every claim in our table has a source, a URL, an access date and a Bouncer result, because we learned that the AI's first answer could be wrong in ways that sound believable.
 > If you did a similar project next time, would you use AI the same way? Would you do anything differently?
+- We would make two changes. First, we would ask the AI for the source and the exact quote at the same time as the claim, so checking is faster. Second, we would check the date of every fact before writing it down, because outdated information was our biggest risk.
 > What is the most important thing this experience taught you about AI as a tool?
-- AI made our research faster, especially for following cases that changed during the project. It also changed how we worked. We spent less time searching and more time checking. Every claim in our table has a source, a URL, an access date and a Bouncer result, because we learned that the AI's first answer could be wrong in ways that sound believable.
-
-- Next time we would use AI the same way for tracking and summarizing, with two changes. First, we would ask the AI for the source and the exact quote at the same time as the claim, so checking is faster. Second, we would check the date of every fact before writing it down, because outdated information was our biggest risk. The most important lesson is that AI is a good research assistant but not a source. It can find and summarize information quickly, but a person still has to open the source and confirm it.
+- AI is a good research assistant but not a source. It can find and summarize information quickly, but a person still has to open the source and confirm it.
